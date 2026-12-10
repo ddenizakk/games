@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lila vs Lava: Destek / Support</title>
+<meta name="description" content="Lila vs Lava: Destek / Support">
+<link rel="icon" href="../assets/lila-vs-lava.png">
+<link rel="stylesheet" href="../assets/site.css">
+<style>:root{--accent:#e8541c}</style>
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+var pick='en';try{var s=localStorage.getItem('lang');if(s==='tr'||s==='en')pick=s;else if((navigator.language||'').toLowerCase().indexOf('tr')===0)pick='tr';}catch(e){if((navigator.language||'').toLowerCase().indexOf('tr')===0)pick='tr';}
+function set(l){var secs=document.querySelectorAll('section[data-lang]');for(var i=0;i<secs.length;i++){secs[i].classList.toggle('on',secs[i].getAttribute('data-lang')===l);}
+var bs=document.querySelectorAll('.lang button');for(var j=0;j<bs.length;j++){bs[j].setAttribute('aria-pressed',bs[j].getAttribute('data-l')===l?'true':'false');}
+d.setAttribute('lang',l);try{localStorage.setItem('lang',l);}catch(e){}}
+document.addEventListener('DOMContentLoaded',function(){set(pick);var bs=document.querySelectorAll('.lang button');for(var k=0;k<bs.length;k++){bs[k].addEventListener('click',function(){set(this.getAttribute('data-l'));});}});
+})();
+</script>
+</head>
+<body>
+<div class="wrap">
+<div class="lang" role="group" aria-label="Language"><button type="button" data-l="tr" aria-pressed="false">Türkçe</button><button type="button" data-l="en" aria-pressed="false">English</button></div><header class="top"><img src="../assets/lila-vs-lava.png" alt="" width="72" height="72"><div class="t"><p class="kicker">Destek · Support</p><h1>Lila vs Lava</h1></div></header><section data-lang="tr" lang="tr"><p class="date">Bir sorun mu yaşadın, bir önerin mi var? Bize yaz, en kısa sürede dönelim.</p>
+<p class="contact">E-posta: <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+<h2>Yazarken eklersen işimiz kolaylaşır</h2>
+<ul><li>Cihaz modeli ve iOS sürümü</li><li>Oyunun sürümü</li><li>Ne oldu, ne zaman oldu, ondan önce ne yapıyordun</li><li>Varsa ekran görüntüsü ya da ekran kaydı</li></ul>
+<h2>Sık sorulanlar</h2><div class="faq">
+<h3>İlerlemem nerede saklanıyor? Yeni telefona taşıyabilir miyim?</h3>
+<p>İlerlemen yalnızca bu cihazda saklanır; hesap ya da bulut kaydı yoktur. iPhone'unu iCloud ya da bilgisayar yedeğinden geri yüklersen oyun verisi de genellikle geri gelir. Oyunu silmek ilerlemeyi siler.</p>
+<h3>Baştan başlamak istiyorum.</h3>
+<p>Oyunu silip yeniden yüklemek tüm ilerlemeyi sıfırlar.</p>
+<h3>Oyunda gerçek para var mı?</h3>
+<p>Oyundaki altın yalnızca oyun içinde kazanılır ve harcanır. Gerçek para ile kumar ya da şans kutusu yoktur.</p>
+</div>
+<p class="links"><a href="privacy.html">Gizlilik politikası</a> · <a href="../index.html">Tüm oyunlarımız</a></p></section><section data-lang="en" lang="en"><p class="date">Having a problem or have an idea? Write to us and we will get back to you as soon as we can.</p>
+<p class="contact">Email: <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+<h2>Please include</h2>
+<ul><li>Your device model and iOS version</li><li>The game version</li><li>What happened, when, and what you were doing before</li><li>A screenshot or screen recording, if you have one</li></ul>
+<h2>Frequently asked questions</h2><div class="faq">
+<h3>Where is my progress saved? Can I move it to a new phone?</h3>
+<p>Your progress is stored only on this device; there is no account or cloud save. If you restore your iPhone from an iCloud or computer backup, the game data usually comes back too. Deleting the game deletes your progress.</p>
+<h3>I want to start over.</h3>
+<p>Deleting and reinstalling the game resets all progress.</p>
+<h3>Is there real money in the game?</h3>
+<p>Gold is only earned and spent inside the game. There is no real-money gambling and there are no loot boxes.</p>
+</div>
+<p class="links"><a href="privacy.html">Privacy policy</a> · <a href="../index.html">All our games</a></p></section>
+</div>
+</body>
+</html>
