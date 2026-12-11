@@ -11,6 +11,7 @@
 <script>
 (function(){var d=document.documentElement;d.classList.add('js');
 var pick='en';try{var s=localStorage.getItem('lang');if(s==='tr'||s==='en')pick=s;else if((navigator.language||'').toLowerCase().indexOf('tr')===0)pick='tr';}catch(e){if((navigator.language||'').toLowerCase().indexOf('tr')===0)pick='tr';}
+var q=(location.search.match(/[?&]lang=(tr|en)/)||[])[1];if(q)pick=q;
 function set(l){var secs=document.querySelectorAll('section[data-lang]');for(var i=0;i<secs.length;i++){secs[i].classList.toggle('on',secs[i].getAttribute('data-lang')===l);}
 var bs=document.querySelectorAll('.lang button');for(var j=0;j<bs.length;j++){bs[j].setAttribute('aria-pressed',bs[j].getAttribute('data-l')===l?'true':'false');}
 d.setAttribute('lang',l);try{localStorage.setItem('lang',l);}catch(e){}}
