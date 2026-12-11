@@ -10,6 +10,10 @@ Site adresi: https://ddenizakk.github.io/games/
 | Lila vs Lava | https://ddenizakk.github.io/games/lila-vs-lava/privacy.html | https://ddenizakk.github.io/games/lila-vs-lava/support.html |
 | Evolution of Adam | https://ddenizakk.github.io/games/evolution-of-adam/privacy.html | https://ddenizakk.github.io/games/evolution-of-adam/support.html |
 
+## Dil
+
+Sayfalar telefonun ya da tarayıcının diline göre Türkçe veya İngilizce açılır; üstteki düğmeyle dil değiştirilebilir. Adresin sonuna `?lang=en` eklenirse her zaman İngilizce, `?lang=tr` eklenirse her zaman Türkçe açılır. App Store Connect'te İngilizce sürümün alanlarına `?lang=en`, Türkçe sürümünkilere `?lang=tr` ekli adresi yaz. Örnek: https://ddenizakk.github.io/games/anadolu-capital/privacy.html?lang=en
+
 ## Nasıl düzenlenir
 
 1. GitHub'da ilgili `.html` dosyasını aç, kalem simgesine bas, metni değiştir, "Commit changes" de.
